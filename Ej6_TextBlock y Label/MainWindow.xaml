@@ -1,0 +1,17 @@
+﻿<Window x:Class="Ej6_TextBlock_y_Label.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Ej6_TextBlock_y_Label"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800"
+        Icon="C:\Users\sanca\source\repos\Ej6_TextBlock y Label\Ej6_TextBlock y Label\Resources\icon.ico">
+
+    <Grid Margin="10">
+        <TextBlock TextWrapping="Wrap">
+            Pagina web:
+            <Hyperlink NavigateUri="https://www.elmundo.es/" RequestNavigate="Hyperlink_RequestNavigate">link</Hyperlink>
+        </TextBlock>
+    </Grid>
+</Window>
